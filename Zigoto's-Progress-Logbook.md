@@ -1,7 +1,7 @@
 Bitácora de progreso de desarrollo de la aplicación web Zigoto. 
 
 
-27 / Agosto / 2024
+**27 / Agosto / 2024**
 
 Primer prueba de Front end
 
