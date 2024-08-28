@@ -1,0 +1,20 @@
+Bitácora de progreso de desarrollo de la aplicación web Matriz. 
+
+
+**27 / Agosto / 2024**
+
+Primer prueba de Front end
+
+<img width="1440" alt="Captura de pantalla 2024-08-27 a la(s) 12 42 24 a m" src="https://github.com/user-attachments/assets/30e2bcb9-45d9-4734-b934-82d1b38e2d1c">
+
+<img width="1440" alt="Captura de pantalla 2024-08-27 a la(s) 12 58 43 a m" src="https://github.com/user-attachments/assets/ffc51caa-6603-4929-9f4c-08a273c7d1ff">
+
+
+**28/ Agosto/2024 **
+
+Segunda prueba con propuesta de diseño UI integrado 
+
+<img width="1431" alt="Captura de pantalla 2024-08-28 a la(s) 5 41 08 p m" src="https://github.com/user-attachments/assets/512ceade-7bac-440f-892e-e6e30f3344ad">
+
+<img width="1435" alt="Captura de pantalla 2024-08-28 a la(s) 5 41 16 p m" src="https://github.com/user-attachments/assets/46a5cb76-f39a-4987-867f-36f2ea219b3b">
+
