@@ -10,7 +10,9 @@ Primer prueba de Front end
 <img width="1440" alt="Captura de pantalla 2024-08-27 a la(s) 12 58 43 a m" src="https://github.com/user-attachments/assets/ffc51caa-6603-4929-9f4c-08a273c7d1ff">
 
 
-**28/ Agosto/2024 **
+-------
+
+**28/ Agosto/2024**
 
 Segunda prueba con propuesta de diseño UI integrado 
 
