@@ -11,8 +11,9 @@ Muckups del sitio web siguiendo la idea de crear zigoto como marca del producto.
 
 ----------------
 
+
 **28 / Agosto / 2024**
 
-![WhatsApp Image 202
-![WhatsApp Image 2024-08-28 at 14 39 46](https://github.com/user-attachments/assets/ba491d6e-8d6d-4f9a-8d6f-4c119c821275)
-4-08-28 at 14 24 45](https://github.com/user-attachments/assets/f476d72d-182c-47e8-9999-b5d5ea178300)
+
+![WhatsApp Image 2024-08-28 at 14 24 45](https://github.com/user-attachments/assets/c582d979-e6a7-4823-8a36-0edb6a111961)
+![WhatsApp Image 2024-08-28 at 14 39 46](https://github.com/user-attachments/assets/88c3e5dc-cfd7-4d48-b663-5275cef48759)
