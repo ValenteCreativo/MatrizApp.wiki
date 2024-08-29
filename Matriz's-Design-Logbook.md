@@ -14,6 +14,8 @@ Muckups del sitio web siguiendo la idea de crear zigoto como marca del producto.
 
 **28 / Agosto / 2024**
 
-
+Muckup de la landing page regresando al branding de Matriz
 ![WhatsApp Image 2024-08-28 at 14 24 45](https://github.com/user-attachments/assets/c582d979-e6a7-4823-8a36-0edb6a111961)
+
+Primera tabla comparativa de membresías. Encontramos la difícultad de precificar lo que podría incluir la suscripción. 
 ![WhatsApp Image 2024-08-28 at 14 39 46](https://github.com/user-attachments/assets/88c3e5dc-cfd7-4d48-b663-5275cef48759)
