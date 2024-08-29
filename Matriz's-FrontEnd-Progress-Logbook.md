@@ -20,3 +20,12 @@ Segunda prueba con propuesta de diseño UI integrado
 
 <img width="1435" alt="Captura de pantalla 2024-08-28 a la(s) 5 41 16 p m" src="https://github.com/user-attachments/assets/46a5cb76-f39a-4987-867f-36f2ea219b3b">
 
+
+-----------
+
+**29 / Agosto/ 2024**
+
+Integración de frontend en Scaffold Eth 2:
+
+<img width="1440" alt="Captura de pantalla 2024-08-29 a la(s) 3 23 37 p m" src="https://github.com/user-attachments/assets/d32d4b5d-de27-42b1-918f-85bafc22d9fd">
+
