@@ -19,3 +19,11 @@ Muckup de la landing page regresando al branding de Matriz
 
 Primera tabla comparativa de membresías. Encontramos la difícultad de precificar lo que podría incluir la suscripción. 
 ![WhatsApp Image 2024-08-28 at 14 39 46](https://github.com/user-attachments/assets/88c3e5dc-cfd7-4d48-b663-5275cef48759)
+
+
+----------------
+
+
+**29 / Agosto / 2024**
+
+
