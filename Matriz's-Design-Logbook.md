@@ -29,4 +29,5 @@ Primer intento para la subpágina de compras al mayoreo
 
 **29 / Agosto / 2024**
 
+<img width="612" alt="Captura de pantalla 2024-08-28 a la(s) 14 38 10" src="https://github.com/user-attachments/assets/524865f9-5aa2-4fc7-a963-77618d6eb9f6">
 
