@@ -11,6 +11,8 @@ Niveles de membresía
 
 <img width="517" alt="Captura de pantalla 2024-08-29 a la(s) 22 56 10" src="https://github.com/user-attachments/assets/3095d30a-36ff-4ed4-a5f7-8551ca0b3874">
 
+
+
 Aunque no esté contemplado en los alcances de este Hackathon, es importante decir que el modelo económico que hemos analizado (inspirado en el caso de Smart.coop) también depende de un 15% de tarifa sobre el monto facturado (a clientes externos) para remunerar los roles operativos del equipo de soporte (fiscal, legal, administrativo, contable, tecnológico, gobernanza, etc.). 
 
 Para ofrecer que las personas participen en el Fondo de Pago Adelantado se requiere que sean 'empleados' o 'socios' (para argumentar que estén usando el aparato administrativo como vehículo fiscal). ¿Cómo podemos hacer un contrato que resuelva esto de otro modo?
