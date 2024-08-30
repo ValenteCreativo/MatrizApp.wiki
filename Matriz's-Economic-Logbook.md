@@ -26,3 +26,11 @@ Membresía completa: actividad empresarial y fondo de pago adelantado
 
 
 -------------------------
+
+**30 / Agosto / 2024**
+
+Cambios a la tabla de membresías para adecuarlo más a las funcionalidades que ya hemos analizado. 
+
+La Membresía Completa tiene un 'proceso de aplicación' pues probablemente significará firmar un contrato legal con el Colectivo Matriz, la cooperativa ya constituida, para evitar cualquier problema fiscal/legal. 
+
+<img width="751" alt="Captura de pantalla 2024-08-30 a la(s) 15 50 15" src="https://github.com/user-attachments/assets/2aaf954e-f125-4891-867a-44b965466f07">
