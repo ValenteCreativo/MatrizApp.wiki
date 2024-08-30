@@ -34,3 +34,9 @@ Cambios a la tabla de membresías para adecuarlo más a las funcionalidades que 
 La Membresía Completa tiene un 'proceso de aplicación' pues probablemente significará firmar un contrato legal con el Colectivo Matriz, la cooperativa ya constituida, para evitar cualquier problema fiscal/legal. 
 
 <img width="751" alt="Captura de pantalla 2024-08-30 a la(s) 15 50 15" src="https://github.com/user-attachments/assets/2aaf954e-f125-4891-867a-44b965466f07">
+
+
+
+¡Logramos una cotización de una póliza de seguros que es individual, instantánea y con varios de los beneficios que buscamos!
+
+<img width="1429" alt="Captura de pantalla 2024-08-30 a la(s) 17 55 19" src="https://github.com/user-attachments/assets/d9ea735a-6c4a-44d2-a3bc-f658709f103b">
