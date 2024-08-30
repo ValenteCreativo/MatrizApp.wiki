@@ -17,8 +17,8 @@ Para ofrecer que las personas participen en el Fondo de Pago Adelantado se requi
 
 
 Idea 2: 
-Membresía básica : hacerla accesible, con prestaciones que sean baratas + acceso a red social (comunidades)
-Membresía mediana: paquete de prestaciones + comunidades premium
+Membresía básica : hacerla accesible, con prestaciones sencillas que sean baratas + acceso a red social (comunidades) + networking
+Membresía mediana: paquete de prestaciones 
 Membresía completa: actividad empresarial y fondo de pago adelantado 
 
 
