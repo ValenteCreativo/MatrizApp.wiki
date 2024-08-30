@@ -31,7 +31,7 @@ Integración de frontend en Scaffold Eth 2:
 
 -----------
 
-**29/ Agosto /2024 **
+**29/ Agosto /2024**
 
 Integración de subpáginas: Descubre, Aprende, Aplica, Nosotros e Iniciar app con Scaffold Eth 2. 
 
