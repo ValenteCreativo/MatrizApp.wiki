@@ -31,3 +31,14 @@ Primer intento para la subpágina de compras al mayoreo
 
 <img width="612" alt="Captura de pantalla 2024-08-28 a la(s) 14 38 10" src="https://github.com/user-attachments/assets/524865f9-5aa2-4fc7-a963-77618d6eb9f6">
 
+**30 / Agosto / 2024**
+
+'Mapa de Usuario' para enlistar subpáginas del micrositio/dapp y confirmar que estamos entendiendo el mismo 'flujo' en la experiencia del usuario. 
+
+Cada página tiene un semaforo que indica su nivel de progreso y potencialmente podremos añadir el link directo para revisarla en directo. :P
+https://app.mural.co/t/alexsoto6941/m/alexsoto6941/1724966664574/95d8dec5053f7722d6d9d868e5ab009823ba286d?sender=ud6461ce37fd968e224f71144
+
+<img width="1437" alt="Captura de pantalla 2024-08-30 a la(s) 15 54 13" src="https://github.com/user-attachments/assets/b385f3ac-5e10-4cbf-9c16-baf0e9f77dcf">
+
+
+
