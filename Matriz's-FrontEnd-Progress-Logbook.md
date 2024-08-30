@@ -29,3 +29,11 @@ Integración de frontend en Scaffold Eth 2:
 
 <img width="1440" alt="Captura de pantalla 2024-08-29 a la(s) 3 23 37 p m" src="https://github.com/user-attachments/assets/d32d4b5d-de27-42b1-918f-85bafc22d9fd">
 
+-----------
+
+## **29/ Agosto /2024 **
+
+Integración de subpáginas: Descubre, Aprende, Aplica, Nosotros e Iniciar app con Scaffold Eth 2. 
+
+![Matriz-front-Scaffold](https://github.com/user-attachments/assets/d1c303f7-2f59-45c0-b47d-94d73cdcb58f)
+
