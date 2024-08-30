@@ -37,3 +37,15 @@ Integración de subpáginas: Descubre, Aprende, Aplica, Nosotros e Iniciar app c
 
 ![Matriz-front-Scaffold](https://github.com/user-attachments/assets/d1c303f7-2f59-45c0-b47d-94d73cdcb58f)
 
+--------
+
+## 30 / Agosto / 2024
+
+página de usuario, Iniciar sesión, feed y perfil desde iniciarapp -- ** Primeros avances**
+
+<img width="1440" alt="Captura de pantalla 2024-08-30 a la(s) 4 02 45 a m" src="https://github.com/user-attachments/assets/d509cb5c-873a-4cdf-84fc-bdce3057e68c">
+
+<img width="1440" alt="Captura de pantalla 2024-08-30 a la(s) 4 00 35 a m" src="https://github.com/user-attachments/assets/cdc34270-bbdc-441d-ab1d-cea6c138d087">
+
+<img width="1440" alt="Captura de pantalla 2024-08-30 a la(s) 4 03 37 a m" src="https://github.com/user-attachments/assets/6cce1f48-6000-459b-8d91-8ffd425d7be9">
+
