@@ -41,7 +41,7 @@ Integración de subpáginas: Descubre, Aprende, Aplica, Nosotros e Iniciar app c
 
 ## 30 / Agosto / 2024
 
-página de usuario, Iniciar sesión, feed y perfil desde iniciarapp -- ** Primeros avances**
+página de usuario, Iniciar sesión, feed y perfil desde iniciarapp -- **Primeros avances**
 
 <img width="1440" alt="Captura de pantalla 2024-08-30 a la(s) 4 02 45 a m" src="https://github.com/user-attachments/assets/d509cb5c-873a-4cdf-84fc-bdce3057e68c">
 
