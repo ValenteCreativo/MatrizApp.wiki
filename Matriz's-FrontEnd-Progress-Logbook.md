@@ -1,7 +1,7 @@
 Bitácora de progreso de desarrollo de la aplicación web Matriz. 
 
 
-**27 / Agosto / 2024**
+## **27 / Agosto / 2024**
 
 Primer prueba de Front end
 
@@ -12,7 +12,7 @@ Primer prueba de Front end
 
 -------
 
-**28/ Agosto/2024**
+## **28/ Agosto/2024**
 
 Segunda prueba con propuesta de diseño UI integrado 
 
@@ -23,7 +23,7 @@ Segunda prueba con propuesta de diseño UI integrado
 
 -----------
 
-**29 / Agosto/ 2024**
+## **29 / Agosto/ 2024**
 
 Integración de frontend en Scaffold Eth 2:
 
@@ -31,7 +31,7 @@ Integración de frontend en Scaffold Eth 2:
 
 -----------
 
-## **29/ Agosto /2024 **
+**29/ Agosto /2024 **
 
 Integración de subpáginas: Descubre, Aprende, Aplica, Nosotros e Iniciar app con Scaffold Eth 2. 
 
