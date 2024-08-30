@@ -16,5 +16,11 @@ Aunque no esté contemplado en los alcances de este Hackathon, es importante dec
 Para ofrecer que las personas participen en el Fondo de Pago Adelantado se requiere que sean 'empleados' o 'socios' (para argumentar que estén usando el aparato administrativo como vehículo fiscal). ¿Cómo podemos hacer un contrato que resuelva esto de otro modo?
 
 
+Idea 2: 
+Membresía básica : hacerla accesible, con prestaciones que sean baratas + acceso a red social (comunidades)
+Membresía mediana: paquete de prestaciones + comunidades premium
+Membresía completa: actividad empresarial y fondo de pago adelantado 
+
+
 
 -------------------------
