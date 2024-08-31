@@ -49,3 +49,12 @@ página de usuario, Iniciar sesión, feed y perfil desde iniciarapp -- **Primero
 
 <img width="1440" alt="Captura de pantalla 2024-08-30 a la(s) 4 03 37 a m" src="https://github.com/user-attachments/assets/6cce1f48-6000-459b-8d91-8ffd425d7be9">
 
+
+---------
+
+30 /Agosto /2024 (Horas después) 
+
+Feed principal 
+
+<img width="1440" alt="Captura de pantalla 2024-08-31 a la(s) 12 12 15 a m" src="https://github.com/user-attachments/assets/468644d6-1b35-4aea-a9c5-18daf5cbf55c">
+
