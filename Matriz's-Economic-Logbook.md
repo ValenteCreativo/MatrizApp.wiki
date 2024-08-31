@@ -49,3 +49,9 @@ Revisando los beneficios de la membresía completa resaltan algunos obstáculos 
 "Para operar de manera legal y fiscalmente correcta, una cooperativa que ofrece factoraje personal en México debe cumplir con una serie de requisitos regulatorios, mantener una gestión transparente y responsable, y contar con una estructura financiera y operativa adecuada. Además, debe ser proactiva en la gestión de riesgos y en la educación de sus socios para maximizar los beneficios y minimizar los problemas legales o fiscales."
 
 [El modelo de "Sistema de Anticipos Colaborativos" que consiste en freelancers apoyándose mutuamente con adelantos de pagos utilizando fondos comunes es innovador, pero también conlleva consideraciones legales y regulatorias importantes en México.]"Para evitar infringir la ley, es fundamental no caer en la práctica de captación de recursos del público, ya que esto está estrictamente regulado. El sistema debe asegurarse de que los fondos provengan únicamente de los miembros del colectivo y no del público en general."
+
+Formulario "'Prestaciones Laborales' para builders de web3 en México" para sondear la postura de la comunidad Web3 vinculada al Hackathon. 
+
+https://forms.gle/4AQ6hzGsXG3udMbT9
+
+<img width="938" alt="Captura de pantalla 2024-08-30 a la(s) 19 19 18" src="https://github.com/user-attachments/assets/ce2ef0d0-816a-4db3-9ca6-7779c8d42749">
