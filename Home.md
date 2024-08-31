@@ -4,4 +4,4 @@ En esta página se encuentra el registro, desarrollo y evolución del proyecto. 
 
 En la barra lateral de la derecha se encuentran las diferentes secciones que hemos trabajado para poder crear el proyecto
 
-## -> 
+# -> 
