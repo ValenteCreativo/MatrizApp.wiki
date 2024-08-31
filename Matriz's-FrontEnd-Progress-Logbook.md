@@ -56,10 +56,19 @@ página de usuario, Iniciar sesión, feed y perfil desde iniciarapp -- **Primero
 
 Feed principal 
 
-<img width="1440" alt="Captura de pantalla 2024-08-31 a la(s) 12 12 15 a m" src="https://github.com/user-attachments/assets/468644d6-1b35-4aea-a9c5-18daf5cbf55c">
+<img width="1440" alt="Captura de pantalla 2024-08-31 a la(s) 4 18 54 a m" src="https://github.com/user-attachments/assets/0f37eefb-e6f9-4f2d-a3c8-abc871477720">
+
+Página Foros 
+
+<img width="1440" alt="Captura de pantalla 2024-08-31 a la(s) 4 17 09 a m" src="https://github.com/user-attachments/assets/24e90df3-2476-406f-b86d-806a5f9a481e">
+
+Página Comunidades
+
+<img width="1440" alt="Captura de pantalla 2024-08-31 a la(s) 4 17 21 a m" src="https://github.com/user-attachments/assets/80bea41e-17e1-46d0-b408-a245de9abecf">
 
 Página Perfil
 
 <img width="1440" alt="Captura de pantalla 2024-08-31 a la(s) 12 36 50 a m" src="https://github.com/user-attachments/assets/d4fa44f7-a50e-401a-bfbc-c56b674a64dd">
+
 
 
