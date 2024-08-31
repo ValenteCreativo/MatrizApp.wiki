@@ -52,7 +52,7 @@ página de usuario, Iniciar sesión, feed y perfil desde iniciarapp -- **Primero
 
 ---------
 
-30 /Agosto /2024 (Horas después) 
+## 31 / Agosto / 2024 (Horas después) 
 
 Feed principal 
 
