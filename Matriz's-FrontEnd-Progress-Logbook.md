@@ -58,3 +58,8 @@ Feed principal
 
 <img width="1440" alt="Captura de pantalla 2024-08-31 a la(s) 12 12 15 a m" src="https://github.com/user-attachments/assets/468644d6-1b35-4aea-a9c5-18daf5cbf55c">
 
+Página Perfil
+
+<img width="1440" alt="Captura de pantalla 2024-08-31 a la(s) 12 35 16 a m" src="https://github.com/user-attachments/assets/49094df3-ffca-458b-be53-47dc35bf880c">
+
+
