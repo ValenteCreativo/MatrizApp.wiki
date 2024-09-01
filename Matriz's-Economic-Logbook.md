@@ -79,5 +79,14 @@ Si se paga anual, ¿tienen que pagar el 100% de contado?
 Obstáculo: para ofrecer un mejor precio en el seguro y otros beneficios, es necesario pagar por adelantado el año entero. 
 ¿Podríamos hacer un liquidity pool para que Matriz adelante el pago y ellos puedan empezar pagando lo correspondiente mensualmente? ¿O es muy riesgoso? 
 
+-------------------------
+
+**01 / Septiembre / 2024**
+
+Valentin: 
+
+1.- Básico: acceso a la comunidad (club) 
+2.- Membresía: seguro + fondo de ahorro
+3.- Alto: fondo de pago adelantado 
 
 
