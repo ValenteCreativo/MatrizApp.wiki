@@ -56,6 +56,7 @@ https://forms.gle/4AQ6hzGsXG3udMbT9
 
 <img width="938" alt="Captura de pantalla 2024-08-30 a la(s) 19 19 18" src="https://github.com/user-attachments/assets/ce2ef0d0-816a-4db3-9ca6-7779c8d42749">
 
+-------------------------
 
 **31 / Agosto / 2024**
 
