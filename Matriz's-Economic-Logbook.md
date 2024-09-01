@@ -55,3 +55,14 @@ Formulario "'Prestaciones Laborales' para builders de web3 en México" para sond
 https://forms.gle/4AQ6hzGsXG3udMbT9
 
 <img width="938" alt="Captura de pantalla 2024-08-30 a la(s) 19 19 18" src="https://github.com/user-attachments/assets/ce2ef0d0-816a-4db3-9ca6-7779c8d42749">
+
+
+**31 / Agosto / 2024**
+
+Aquí un spreadsheet donde estaremos aterrizando los 'costos' de las membresías, así como comparativos de diferentes servicios, beneficios, etc.
+
+https://docs.google.com/spreadsheets/d/1OONN-dTXvPBz1sLcx4E8sDS5emhspMkZJp2JG_pn0kU/edit?gid=0#gid=0
+
+<img width="981" alt="Captura de pantalla 2024-09-01 a la(s) 0 06 15" src="https://github.com/user-attachments/assets/05d979a3-b259-4bd0-9c90-35e98441e032">
+
+
