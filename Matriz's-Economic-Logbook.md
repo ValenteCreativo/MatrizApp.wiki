@@ -66,4 +66,15 @@ https://docs.google.com/spreadsheets/d/1OONN-dTXvPBz1sLcx4E8sDS5emhspMkZJp2JG_pn
 
 <img width="981" alt="Captura de pantalla 2024-09-01 a la(s) 0 06 15" src="https://github.com/user-attachments/assets/05d979a3-b259-4bd0-9c90-35e98441e032">
 
+Tabla de beneficios actualizada
+
+Eliminamos 'compras colectivas' (que puede entrar en 'descuentos') y sumamos 'wellness'. 
+
+
+
+<img width="822" alt="Captura de pantalla 2024-09-01 a la(s) 0 41 55" src="https://github.com/user-attachments/assets/b6e83914-6f49-4f8a-8d39-fefa67067363">
+
+
+
+
 
