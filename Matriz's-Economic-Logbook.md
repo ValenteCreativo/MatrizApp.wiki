@@ -69,7 +69,7 @@ https://docs.google.com/spreadsheets/d/1OONN-dTXvPBz1sLcx4E8sDS5emhspMkZJp2JG_pn
 Tabla de beneficios actualizada
 
 Eliminamos 'compras colectivas' (que puede entrar en 'descuentos') y sumamos 'wellness'. 
-
+'Descuentos' pasa a ser un beneficio del 2do nivel (porque requiere ya autogestionar compras colectivas) y 'suscripciones' también busca que con conseguir el # de miembros suficientes para sacarla por descuento, se crea el grupo y se hace.  
 
 
 <img width="822" alt="Captura de pantalla 2024-09-01 a la(s) 0 41 55" src="https://github.com/user-attachments/assets/b6e83914-6f49-4f8a-8d39-fefa67067363">
