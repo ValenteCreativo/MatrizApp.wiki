@@ -75,6 +75,9 @@ Eliminamos 'compras colectivas' (que puede entrar en 'descuentos') y sumamos 'we
 <img width="822" alt="Captura de pantalla 2024-09-01 a la(s) 0 41 55" src="https://github.com/user-attachments/assets/b6e83914-6f49-4f8a-8d39-fefa67067363">
 
 
+Si se paga anual, ¿tienen que pagar el 100% de contado? 
+Obstáculo: para ofrecer un mejor precio en el seguro y otros beneficios, es necesario pagar por adelantado el año entero. 
+¿Podríamos hacer un liquidity pool para que Matriz adelante el pago y ellos puedan empezar pagando lo correspondiente mensualmente? ¿O es muy riesgoso? 
 
 
 
