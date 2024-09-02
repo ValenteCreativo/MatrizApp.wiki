@@ -90,3 +90,6 @@ Valentin:
 3.- Alto: fondo de pago adelantado 
 
 
+Conversación profunda sobre Matriz y su visión
+<img width="1440" alt="Captura de pantalla 2024-09-01 a la(s) 21 52 10" src="https://github.com/user-attachments/assets/35e8c425-735e-47cf-a73f-dca4fe51c33f">
+
