@@ -2,7 +2,7 @@ Bitácora de progreso de desarrollo del diseño de Matriz
 
 **27 / Agosto / 2024**
 
-Muckups del sitio web siguiendo la idea de crear zigoto como marca del producto. 
+Mockups del sitio web siguiendo la idea de crear zigoto como marca del producto. 
 
 ![WhatsApp Image 2024-08-27 at 20 44 01](https://github.com/user-attachments/assets/4a3b5b01-f821-4a2e-b761-01d9cf80511c)
 ![WhatsApp Image 2024-08-27 at 16 23 43](https://github.com/user-attachments/assets/a58f306b-7a3e-425f-914e-32365fb86f52)
@@ -14,7 +14,7 @@ Muckups del sitio web siguiendo la idea de crear zigoto como marca del producto.
 
 **28 / Agosto / 2024**
 
-Muckup de la landing page regresando al branding de Matriz
+Mockup de la landing page regresando al branding de Matriz
 ![WhatsApp Image 2024-08-28 at 14 24 45](https://github.com/user-attachments/assets/c582d979-e6a7-4823-8a36-0edb6a111961)
 
 Primera tabla comparativa de membresías. Encontramos la difícultad de precificar lo que podría incluir la suscripción. 
