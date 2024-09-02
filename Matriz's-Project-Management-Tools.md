@@ -3,7 +3,7 @@ Asana:
 https://app.asana.com/0/1208153374609157/1208153379711686
 
 -----------
-27 / Agosto /2024
+## 27 / Agosto /2024
 Primer vaciado de información y distribución de tareas en Asana.
 
 <img width="1440" alt="Captura de pantalla 2024-08-27 a la(s) 1 18 05 a m" src="https://github.com/user-attachments/assets/410bb781-1251-4784-a60b-b96940164576">
@@ -11,7 +11,7 @@ Primer vaciado de información y distribución de tareas en Asana.
 
 -----------
 
-1 / Septiembre /2024
+## 1 / Septiembre /2024
 
 Revisión de actividades y avances
 
