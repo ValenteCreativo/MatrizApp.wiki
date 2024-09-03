@@ -10,6 +10,8 @@ https://sourcecred.io/
 
 https://www.samudai.xyz/
 
+https://www.alchemy.com/dapps/metopia
+
 DEFI: 
 
 https://www.metapool.app/
