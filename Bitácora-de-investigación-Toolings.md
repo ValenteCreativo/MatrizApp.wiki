@@ -14,7 +14,7 @@
 
 - https://www.alchemy.com/dapps/metopia
 
-- https://www.alchemy.com/dapps/daostack
+- https://github.com/daostack
 
 - https://daohaus.club/
 
