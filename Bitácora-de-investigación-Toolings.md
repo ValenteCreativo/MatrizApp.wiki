@@ -14,6 +14,10 @@
 
 - https://www.alchemy.com/dapps/metopia
 
+- https://www.alchemy.com/dapps/daostack
+
+- https://daohaus.club/
+
 *DEFI:* 
 
 - https://www.metapool.app/
