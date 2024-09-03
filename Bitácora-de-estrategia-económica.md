@@ -93,3 +93,10 @@ Valentin:
 Conversación profunda sobre Matriz y su visión
 <img width="1440" alt="Captura de pantalla 2024-09-01 a la(s) 21 52 10" src="https://github.com/user-attachments/assets/35e8c425-735e-47cf-a73f-dca4fe51c33f">
 
+-------------------------
+
+**02 / Septiembre / 2024**
+
+Buscando simplificar, rehicimos las membresías 
+
+<img width="506" alt="Captura de pantalla 2024-09-02 a la(s) 22 52 28" src="https://github.com/user-attachments/assets/0a4370a4-cf9b-4db7-81fb-c6bb9a034652">
