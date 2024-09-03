@@ -40,5 +40,13 @@ https://app.mural.co/t/alexsoto6941/m/alexsoto6941/1724966664574/95d8dec5053f772
 
 <img width="1437" alt="Captura de pantalla 2024-08-30 a la(s) 15 54 13" src="https://github.com/user-attachments/assets/b385f3ac-5e10-4cbf-9c16-baf0e9f77dcf">
 
+**'2 / Septiembre / 2024**
+
+Abrimos un PPT para armar el esqueleto del Pitch Deck 
+
+https://docs.google.com/presentation/d/11a7nxJ9vDDpVGQbhGLYRQS2yW3PJIjByXJY-rfFeXXY/edit?usp=sharing
+
+<img width="1434" alt="Captura de pantalla 2024-09-02 a la(s) 22 51 36" src="https://github.com/user-attachments/assets/10be8598-6c7e-4c70-9c20-1a33b88a5071">
+
 
 
