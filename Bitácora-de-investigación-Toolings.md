@@ -1,18 +1,24 @@
-DAO MAKERS:
+# Posibles implementaciones
 
-https://colony.io/product
+*DAO MAKERS:*
 
-https://aragon.org/
+- https://colony.io/product
 
-https://www.console.xyz/
+- https://aragon.org/
 
-https://sourcecred.io/
+- https://www.console.xyz/
 
-https://www.samudai.xyz/
+- https://sourcecred.io/
 
-https://www.alchemy.com/dapps/metopia
+- https://www.samudai.xyz/
 
-DEFI: 
+- https://www.alchemy.com/dapps/metopia
 
-https://www.metapool.app/
+*DEFI:* 
+
+- https://www.metapool.app/
+
+*Notificaciones:*
+
+- Push Protocol
 
