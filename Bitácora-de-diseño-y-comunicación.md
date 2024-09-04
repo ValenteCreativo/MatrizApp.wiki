@@ -48,5 +48,12 @@ https://docs.google.com/presentation/d/11a7nxJ9vDDpVGQbhGLYRQS2yW3PJIjByXJY-rfFe
 
 <img width="1434" alt="Captura de pantalla 2024-09-02 a la(s) 22 51 36" src="https://github.com/user-attachments/assets/10be8598-6c7e-4c70-9c20-1a33b88a5071">
 
+**'3 / Septiembre / 2024**
+
+Hicimos variantes del isotipo para el POAP y posibles NFTs
+
+<img width="603" alt="Captura de pantalla 2024-09-03 a la(s) 21 00 37" src="https://github.com/user-attachments/assets/f3c5e8f1-a8da-45b9-9a9e-f185534f86a7">
+<img width="458" alt="Captura de pantalla 2024-09-03 a la(s) 21 00 50" src="https://github.com/user-attachments/assets/7b5a8a7c-dcdc-45fd-b900-0962ec0e9804">
+<img width="1440" alt="Captura de pantalla 2024-09-03 a la(s) 21 00 58" src="https://github.com/user-attachments/assets/2e8df7ad-25c1-4c60-8374-abb3f780c85e">
 
 
