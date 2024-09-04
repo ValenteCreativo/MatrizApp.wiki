@@ -70,5 +70,8 @@ Página Perfil
 
 <img width="1440" alt="Captura de pantalla 2024-08-31 a la(s) 12 36 50 a m" src="https://github.com/user-attachments/assets/d4fa44f7-a50e-401a-bfbc-c56b674a64dd">
 
+Página Ajustes
+
+<img width="1439" alt="Captura de pantalla 2024-09-03 a la(s) 6 47 02 p m" src="https://github.com/user-attachments/assets/0810ccca-8c3e-403e-879f-c07694ff7c5b">
 
 
