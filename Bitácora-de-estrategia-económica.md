@@ -123,3 +123,10 @@ Llamada con Wellhub para confirmar que somos elegibles a tener su plan y entende
 <img width="1440" alt="Captura de pantalla 2024-09-05 a la(s) 11 40 45" src="https://github.com/user-attachments/assets/0e29fb8f-89e2-4348-8a7d-ce2dd317e556">
 
 <img width="867" alt="Captura de pantalla 2024-09-05 a la(s) 11 58 24" src="https://github.com/user-attachments/assets/159042d3-fcec-497e-8844-57998e586a19">
+
+
+Llamada con Udemy para valorar si su membresía podría ser viable para la membresía más completa. 
+
+<img width="949" alt="Captura de pantalla 2024-09-05 a la(s) 17 49 01" src="https://github.com/user-attachments/assets/717e0b1c-29a9-49f8-b3d9-a0b99ce62748">
+
+
