@@ -24,7 +24,6 @@ Membresía mediana: paquete de prestaciones
 Membresía completa: actividad empresarial y fondo de pago adelantado 
 
 
-
 -------------------------
 
 **30 / Agosto / 2024**
@@ -100,6 +99,7 @@ Conversación profunda sobre Matriz y su visión
 Buscando simplificar, rehicimos las membresías 
 
 <img width="506" alt="Captura de pantalla 2024-09-02 a la(s) 22 52 28" src="https://github.com/user-attachments/assets/0a4370a4-cf9b-4db7-81fb-c6bb9a034652">
+
 -------------------------
 
 **03 / Septiembre / 2024**
@@ -108,6 +108,7 @@ Trabajamos en una tabla que aterrizara los costos de la membresía para identifi
 Nuestro primer saque:
 
 <img width="522" alt="Captura de pantalla 2024-09-03 a la(s) 21 08 50" src="https://github.com/user-attachments/assets/95d95e36-87ad-45d3-aa74-e77517150a3a">
+
 -------------------------
 
 **04 / Septiembre / 2024**
