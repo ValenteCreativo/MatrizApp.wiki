@@ -100,6 +100,7 @@ Conversación profunda sobre Matriz y su visión
 Buscando simplificar, rehicimos las membresías 
 
 <img width="506" alt="Captura de pantalla 2024-09-02 a la(s) 22 52 28" src="https://github.com/user-attachments/assets/0a4370a4-cf9b-4db7-81fb-c6bb9a034652">
+-------------------------
 
 **03 / Septiembre / 2024**
 
@@ -107,3 +108,17 @@ Trabajamos en una tabla que aterrizara los costos de la membresía para identifi
 Nuestro primer saque:
 
 <img width="522" alt="Captura de pantalla 2024-09-03 a la(s) 21 08 50" src="https://github.com/user-attachments/assets/95d95e36-87ad-45d3-aa74-e77517150a3a">
+-------------------------
+
+**04 / Septiembre / 2024**
+
+ Decidimos modificar el beneficio de 'formaciones' por 'espacios de co-working' que pueden ser más fáciles de generalizar. 
+
+-------------------------
+**05 / Septiembre / 2024**
+
+Llamada con Wellhub para confirmar que somos elegibles a tener su plan y entender los costos
+
+<img width="1440" alt="Captura de pantalla 2024-09-05 a la(s) 11 40 45" src="https://github.com/user-attachments/assets/0e29fb8f-89e2-4348-8a7d-ce2dd317e556">
+
+<img width="867" alt="Captura de pantalla 2024-09-05 a la(s) 11 58 24" src="https://github.com/user-attachments/assets/159042d3-fcec-497e-8844-57998e586a19">
