@@ -129,4 +129,8 @@ Llamada con Udemy para valorar si su membresía podría ser viable para la membr
 
 <img width="949" alt="Captura de pantalla 2024-09-05 a la(s) 17 49 01" src="https://github.com/user-attachments/assets/717e0b1c-29a9-49f8-b3d9-a0b99ce62748">
 
+Cotizaciones de diferentes beneficios
+<img width="1371" alt="Captura de pantalla 2024-09-05 a la(s) 19 42 21" src="https://github.com/user-attachments/assets/1830f738-240e-4a42-9933-a94e19ad5bb7">
+
+
 
