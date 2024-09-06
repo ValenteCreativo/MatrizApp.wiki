@@ -133,4 +133,11 @@ Cotizaciones de diferentes beneficios
 <img width="1371" alt="Captura de pantalla 2024-09-05 a la(s) 19 42 21" src="https://github.com/user-attachments/assets/1830f738-240e-4a42-9933-a94e19ad5bb7">
 
 
+Un primer saque al modelo económico del 'Liquidity Pool' (y su utilización en la financiación de mejores contratos de prestación de servicios). 
+https://app.mural.co/t/alexsoto6941/m/alexsoto6941/1725569611087/2b2b505495b68406424cb11ede3e6ae298cea64c?sender=ud6461ce37fd968e224f71144
+
+<img width="1433" alt="Captura de pantalla 2024-09-05 a la(s) 19 47 03" src="https://github.com/user-attachments/assets/1ea50e00-a8ad-4b07-a28d-40ffd3998fbf">
+
+
+
 
