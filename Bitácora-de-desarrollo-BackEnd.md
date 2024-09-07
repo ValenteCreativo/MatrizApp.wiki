@@ -2,7 +2,7 @@
 
 --------------------
 
-##6 / septiembre / 2024
+## 6 / septiembre / 2024
 
 Se creó la carpeta "BackEnd" y se instalaron las dependencias [Cors, express y Jsonwebtoken] y módulos iniciales para desarrollo.
 
