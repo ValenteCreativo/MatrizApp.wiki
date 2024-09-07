@@ -40,7 +40,7 @@ https://app.mural.co/t/alexsoto6941/m/alexsoto6941/1724966664574/95d8dec5053f772
 
 <img width="1437" alt="Captura de pantalla 2024-08-30 a la(s) 15 54 13" src="https://github.com/user-attachments/assets/b385f3ac-5e10-4cbf-9c16-baf0e9f77dcf">
 
-## **'2 / Septiembre / 2024**
+## **2 / Septiembre / 2024**
 
 Abrimos un PPT para armar el esqueleto del Pitch Deck 
 
@@ -48,7 +48,7 @@ https://docs.google.com/presentation/d/11a7nxJ9vDDpVGQbhGLYRQS2yW3PJIjByXJY-rfFe
 
 <img width="1434" alt="Captura de pantalla 2024-09-02 a la(s) 22 51 36" src="https://github.com/user-attachments/assets/10be8598-6c7e-4c70-9c20-1a33b88a5071">
 
-## **'3 / Septiembre / 2024**
+## **3 / Septiembre / 2024**
 
 Hicimos variantes del isotipo para el POAP y posibles NFTs
 
@@ -56,7 +56,7 @@ Hicimos variantes del isotipo para el POAP y posibles NFTs
 <img width="458" alt="Captura de pantalla 2024-09-03 a la(s) 21 00 50" src="https://github.com/user-attachments/assets/7b5a8a7c-dcdc-45fd-b900-0962ec0e9804">
 <img width="1440" alt="Captura de pantalla 2024-09-03 a la(s) 21 00 58" src="https://github.com/user-attachments/assets/2e8df7ad-25c1-4c60-8374-abb3f780c85e">
 
-## **'3 - 5 / septiembre / 2024**
+## **3 - 5 / septiembre / 2024**
 
 Corrimos encuesta para realizar estudio de mercado en comunidades Web 3 + entregamos POAP por participar en la misma
 
