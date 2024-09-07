@@ -1,5 +1,5 @@
 
-**29 / Agosto / 2024**
+## **29 / Agosto / 2024**
 
 
 ¿Se requiere que los trabajadores autónomos sean pagados en nómina para que puedan aplicar a seguros colectivos y/o ciertas prestaciones? 
@@ -26,7 +26,7 @@ Membresía completa: actividad empresarial y fondo de pago adelantado
 
 -------------------------
 
-**30 / Agosto / 2024**
+## **30 / Agosto / 2024**
 
 Cambios a la tabla de membresías para adecuarlo más a las funcionalidades que ya hemos analizado. 
 
@@ -57,7 +57,7 @@ https://forms.gle/4AQ6hzGsXG3udMbT9
 
 -------------------------
 
-**31 / Agosto / 2024**
+## **31 / Agosto / 2024**
 
 Aquí un spreadsheet donde estaremos aterrizando los 'costos' de las membresías, así como comparativos de diferentes servicios, beneficios, etc.
 
@@ -80,7 +80,7 @@ Obstáculo: para ofrecer un mejor precio en el seguro y otros beneficios, es nec
 
 -------------------------
 
-**01 / Septiembre / 2024**
+## **01 / Septiembre / 2024**
 
 Valentin: 
 
@@ -94,7 +94,7 @@ Conversación profunda sobre Matriz y su visión
 
 -------------------------
 
-**02 / Septiembre / 2024**
+## **02 / Septiembre / 2024**
 
 Buscando simplificar, rehicimos las membresías 
 
@@ -102,7 +102,7 @@ Buscando simplificar, rehicimos las membresías
 
 -------------------------
 
-**03 / Septiembre / 2024**
+## **03 / Septiembre / 2024**
 
 Trabajamos en una tabla que aterrizara los costos de la membresía para identificar el 'precio' al que lo estaríamos ofreciendo. 
 Nuestro primer saque:
@@ -111,12 +111,12 @@ Nuestro primer saque:
 
 -------------------------
 
-**04 / Septiembre / 2024**
+## **04 / Septiembre / 2024**
 
  Decidimos modificar el beneficio de 'formaciones' por 'espacios de co-working' que pueden ser más fáciles de generalizar. 
 
 -------------------------
-**05 / Septiembre / 2024**
+## **05 / Septiembre / 2024**
 
 Llamada con Wellhub para confirmar que somos elegibles a tener su plan y entender los costos
 
@@ -139,7 +139,7 @@ https://app.mural.co/t/alexsoto6941/m/alexsoto6941/1725569611087/2b2b505495b6840
 <img width="1433" alt="Captura de pantalla 2024-09-05 a la(s) 19 47 03" src="https://github.com/user-attachments/assets/1ea50e00-a8ad-4b07-a28d-40ffd3998fbf">
 
 -------------------------
-**06 / Septiembre / 2024**
+## **06 / Septiembre / 2024**
 Llamada con Passwork para considerar una membresía de coworking
 
 <img width="1440" alt="Captura de pantalla 2024-09-06 a la(s) 11 44 36" src="https://github.com/user-attachments/assets/851fc87a-2149-4595-b0b3-1703211ce46c">
