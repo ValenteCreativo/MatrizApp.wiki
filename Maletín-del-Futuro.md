@@ -1,4 +1,4 @@
-Ideas a explorar en el desarrollo de la versión 2.0
+## Ideas a explorar en el desarrollo de la versión 2.0
 
 * Ofrecer a los miembros realizar una 'contratación personalizada' de beneficios y prestaciones que permita pagar 'lo que uno quiere'. 
 La experiencia de usuario seria más cercana a la de un 'carrito' que va añadiendo beneficios que se traduce a un stack de contratos inteligentes. 
