@@ -11,3 +11,13 @@ Conexión con la red Soneium, bridge tokens de prueba y deploy de contrato intel
 <img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 12 23 21 a m" src="https://github.com/user-attachments/assets/eb03ea11-4b2d-4c32-8040-cea54fba8733">
 <img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 12 25 20 a m" src="https://github.com/user-attachments/assets/52f83738-7f2e-405a-b660-384b1acbcda4">
 
+--- 
+
+Prueba contrato dos: Se creó nueva carpeta para testear contratos, y hacer deploy localmente en la red de Minato
+
+<img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 3 38 46 a m" src="https://github.com/user-attachments/assets/d00c47a7-8cf9-4bf2-afe8-3842b7526fb3">
+
+<img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 3 39 50 a m" src="https://github.com/user-attachments/assets/0bf37cb8-7569-4964-beb0-e269c83a0734">
+
+
+
