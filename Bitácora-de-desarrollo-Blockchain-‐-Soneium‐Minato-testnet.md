@@ -13,7 +13,7 @@ Esta bitácora llevará un registro del proceso para conectar e implementar tecn
 
 --- 
 
-**Prueba contrato dos: Se creó nueva carpeta para testear contratos, y hacer deploy localmente en la red de Minato**
+**Prueba contrato dos: Se creó nuevo proyecto para testear contratos, y hacer deploy localmente en la red de Minato**
 
 <img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 3 38 46 a m" src="https://github.com/user-attachments/assets/d00c47a7-8cf9-4bf2-afe8-3842b7526fb3">
 
