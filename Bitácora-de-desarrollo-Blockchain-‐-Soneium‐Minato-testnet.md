@@ -4,7 +4,7 @@ Esta bitácora llevará un registro del proceso para conectar e implementar tecn
 
 # 7/septiembre/2024
 
-**Conexión con la red Soneium, bridge tokens de prueba y deploy de contrato inteligente prueba en la testnet de Minato. 
+**Conexión con la red Soneium, bridge tokens de prueba y deploy de contrato inteligente prueba en la testnet de Minato.** 
 
 <img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 12 09 53 a m" src="https://github.com/user-attachments/assets/98801cf4-f71b-4132-9c29-ce563ef5fdb8">
 <img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 12 13 50 a m" src="https://github.com/user-attachments/assets/8b41a6a0-a5d4-4885-9bf9-c4c0fe98c334">
@@ -13,7 +13,7 @@ Esta bitácora llevará un registro del proceso para conectar e implementar tecn
 
 --- 
 
-**Prueba contrato dos: Se creó nueva carpeta para testear contratos, y hacer deploy localmente en la red de Minato
+**Prueba contrato dos: Se creó nueva carpeta para testear contratos, y hacer deploy localmente en la red de Minato**
 
 <img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 3 38 46 a m" src="https://github.com/user-attachments/assets/d00c47a7-8cf9-4bf2-afe8-3842b7526fb3">
 
