@@ -1,5 +1,6 @@
-## Esta bitácora llevará un registro del proceso para conectar e implementar tecnología Blockchain en el proyecto Matriz utilizando Hardhat y la red de prueba Minato de Soneium.
+Esta bitácora llevará un registro del proceso para conectar e implementar tecnología Blockchain en el proyecto Matriz utilizando Hardhat y la red de prueba Minato de Soneium.
 
+------------------------
 
 # 7/septiembre/2024
 
