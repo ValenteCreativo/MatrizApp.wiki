@@ -26,3 +26,7 @@
 
 - Push Protocol
 
+*Account Abstraction/ Smart Wallets*
+
+- https://portal.thirdweb.com/references/wallets/v2/SmartWallet
+
