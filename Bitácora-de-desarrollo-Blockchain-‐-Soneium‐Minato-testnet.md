@@ -1,0 +1,12 @@
+## Esta bitácora llevará un registro del proceso para conectar e implementar tecnología Blockchain en el proyecto Matriz utilizando Hardhat y la red de prueba Minato de Soneium.
+
+
+# 7/septiembre/2024
+
+Conexión con la red Soneium, bridge tokens de prueba y deploy de contrato inteligente prueba en la testnet de Minato. 
+
+<img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 12 09 53 a m" src="https://github.com/user-attachments/assets/98801cf4-f71b-4132-9c29-ce563ef5fdb8">
+<img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 12 13 50 a m" src="https://github.com/user-attachments/assets/8b41a6a0-a5d4-4885-9bf9-c4c0fe98c334">
+<img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 12 23 21 a m" src="https://github.com/user-attachments/assets/eb03ea11-4b2d-4c32-8040-cea54fba8733">
+<img width="1440" alt="Captura de pantalla 2024-09-07 a la(s) 12 25 20 a m" src="https://github.com/user-attachments/assets/52f83738-7f2e-405a-b660-384b1acbcda4">
+
