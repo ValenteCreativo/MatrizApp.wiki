@@ -145,4 +145,11 @@ Llamada con Passwork para considerar una membresía de coworking
 <img width="1440" alt="Captura de pantalla 2024-09-06 a la(s) 11 44 36" src="https://github.com/user-attachments/assets/851fc87a-2149-4595-b0b3-1703211ce46c">
 
 
+-------------------------
+## **09 / Septiembre / 2024**
+Llamada con Pluria para comparar su membresía de coworking con la conversación de Passwork
+
+<img width="1440" alt="Captura de pantalla 2024-09-09 a la(s) 10 37 33" src="https://github.com/user-attachments/assets/d49eb1ac-72e5-4dde-8c7c-fe1b27c1953d">
+
+
 
