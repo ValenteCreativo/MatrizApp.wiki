@@ -86,3 +86,8 @@ Resalto que es el primer 'código' que realiza Alex :P
 <img width="1440" alt="Captura de pantalla 2024-09-09 a la(s) 19 35 01" src="https://github.com/user-attachments/assets/1401cdbe-e03e-4f45-90c2-321ddf711ced">
 
 
+Trabajo en una idea de front que sea lúdica e interactiva. 
+
+https://i.postimg.cc/FRPGsC08/Home-hobbit.png
+
+
