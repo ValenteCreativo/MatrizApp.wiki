@@ -22,7 +22,7 @@ Esta bitácora llevará un registro del proceso para conectar e implementar tecn
 
 ------------------------
 
-# 7/septiembre/2024
+# 9/septiembre/2024
 
 Hablamos con Enrique Guasp de Core para explorar cómo es que podemos integrar su tecnología para resolver asuntos operativos. 
 
