@@ -24,7 +24,7 @@ Esta bitácora llevará un registro del proceso para conectar e implementar tecn
 
 ## 9/septiembre/2024
 
-Hablamos con Enrique Guasp de Core para explorar cómo es que podemos integrar su tecnología para resolver asuntos operativos. 
+**Hablamos con Enrique Guasp de Core DAO para explorar cómo es que podemos integrar su tecnología para resolver asuntos operativos.**
 
 ![WhatsApp Image 2024-09-09 at 17 20 39](https://github.com/user-attachments/assets/87dfd667-fa5f-4e83-b498-e95cb3268f74)
 
