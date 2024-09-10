@@ -22,14 +22,22 @@ Esta bitácora llevará un registro del proceso para conectar e implementar tecn
 
 ------------------------
 
-# 9/septiembre/2024
+## 9/septiembre/2024
 
 Hablamos con Enrique Guasp de Core para explorar cómo es que podemos integrar su tecnología para resolver asuntos operativos. 
 
 ![WhatsApp Image 2024-09-09 at 17 20 39](https://github.com/user-attachments/assets/87dfd667-fa5f-4e83-b498-e95cb3268f74)
 
-Logramos correr 3 contratos inteligentes usando Core. 
-Ahora falta hacer el front de la Dapp :) 
+**Logramos correr 3 contratos inteligentes usando Core. 
+Ahora falta hacer el front de la Dapp :)** 
 
 ![WhatsApp Image 2024-09-09 at 19 35 29](https://github.com/user-attachments/assets/b2919017-25e2-4653-be03-9f4783c98edc)
 
+## 10 /septiembre/2024
+
+**Se desarrolló una Dapp de Staking funcional en localhost:3000 utilizando la testnet de Core.** 
+
+
+![photo_2024-09-10 11 53 11](https://github.com/user-attachments/assets/799ab172-2e3a-430f-aeb2-4d1665207dc7)
+
+<img width="1324" alt="Captura de pantalla 2024-09-10 a la(s) 11 54 05 a m" src="https://github.com/user-attachments/assets/f7bcd344-6304-4490-94bf-ca3a91e897b6">
