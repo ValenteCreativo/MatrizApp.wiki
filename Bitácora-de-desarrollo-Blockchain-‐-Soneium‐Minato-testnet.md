@@ -28,3 +28,8 @@ Hablamos con Enrique Guasp de Core para explorar cómo es que podemos integrar s
 
 ![WhatsApp Image 2024-09-09 at 17 20 39](https://github.com/user-attachments/assets/87dfd667-fa5f-4e83-b498-e95cb3268f74)
 
+Logramos correr 3 contratos inteligentes usando Core. 
+Ahora falta hacer el front de la Dapp :) 
+
+![WhatsApp Image 2024-09-09 at 19 35 29](https://github.com/user-attachments/assets/b2919017-25e2-4653-be03-9f4783c98edc)
+
