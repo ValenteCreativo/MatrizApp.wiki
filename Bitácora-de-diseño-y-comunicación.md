@@ -86,8 +86,12 @@ Resalto que es el primer 'código' que realiza Alex :P
 <img width="1440" alt="Captura de pantalla 2024-09-09 a la(s) 19 35 01" src="https://github.com/user-attachments/assets/1401cdbe-e03e-4f45-90c2-321ddf711ced">
 
 
-Trabajo en una idea de front que sea lúdica e interactiva. 
+Trabajo en una idea de front que sea lúdica e interactiva usando midjourney. 
+Prompt original: 
+_"Es como tu pequeña guarida. El lugar a donde vuelves a sentirte seguro y a retomar fuerzas. Ahí tienes guardadas tus pertenencias más valiosas y todas tus herramientas de trabajo. Por el gran orden que tienes, todo cabe perfectamente acomodado en pequeños cajones y ganchos. A un menos de un metro de distancia, tienes acceso a todo lo que puedas necesitar.  El lugar se siente acogedor, como la casa de un duende, con un acabado de madera. Resulta más un closet que un cuarto, pero hay muchas cosas que se ven al mismo tiempo."_
 
-https://i.postimg.cc/FRPGsC08/Home-hobbit.png
+
+![Home hobbit](https://github.com/user-attachments/assets/01c64848-39fc-4bc2-829d-f4f5a48c1cea)
+
 
 
